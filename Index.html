@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Anuario 2024 - 2025</title>
+
+  <!-- Estilos globales -->
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Estilos específicos del Home -->
+  <link rel="stylesheet" href="css/Home.css">
+</head>
+<body>
+  <!-- Sección Hero -->
+  <section class="hero">
+    <!-- Capas de efectos -->
+    <div class="rain"></div>
+    <div class="leaves"></div>
+
+    <!-- Layout a 3 columnas -->
+    <div class="hero__layout">
+      <!-- IZQUIERDA: título + logo -->
+      <div class="hero__left">
+        <h1 class="hero__title">ANUARIO</h1>
+        <h1 class="hero__title">2024 - 2025</h1>
+        <img src="img/LogoReyes.svg" alt="Logo Colegio Reyes Católicos" class="logo">
+      </div>
+
+      <!-- CENTRO: ilustración principal + elementos -->
+      <div class="hero__center">
+        <div class="illustrations">
+          <img src="img/IlustracionGeneral.gif" alt="Ilustración principal" class="ilustracion-general">
+
+          <!-- Mariposas -->
+          <img src="img/Mariposa.gif" alt="Mariposa" class="ilustracion mariposa arriba">
+          <img src="img/Mariposa.gif" alt="Mariposa" class="ilustracion mariposa abajo">
+
+          <!-- Peces -->
+          <img src="img/Pez1.gif" alt="Pez" class="ilustracion pez1">
+          <img src="img/Pez2.gif" alt="Pez" class="ilustracion pez2">
+        </div>
+      </div>
+
+      <!-- DERECHA: menú con animales -->
+      <div class="hero__right">
+        <nav class="menu">
+          <div class="menu-item step-0">
+            <img src="img/Pajaro1.gif" alt="Pájaro" class="menu-icon lg top-left">
+            <a href="Pages/Bioreyes.html" class="btn btn--dark">
+              <span class="btn__face btn__front">BIOREYES</span>
+              <span class="btn__face btn__back">VOCES</span>
+            </a>
+          </div>
+
+          <div class="menu-item step-1">
+            <img src="img/Saltamontes.gif" alt="Saltamontes" class="menu-icon lg top-right">
+            <a href="Pages/memorias.html" class="btn btn--lime">
+              <span class="btn__face btn__front">MEMORIAS</span>
+              <span class="btn__face btn__back">COLMENAS</span>
+            </a>
+          </div>
+
+          <div class="menu-item step-2">
+            <img src="img/Rana1.gif" alt="Rana" class="menu-icon lg top-left">
+            <a href="Pages/fotos.html" class="btn btn--yellow btn--wide">
+              <span class="btn__face btn__front">FOTOS POR CURSOS</span>
+              <span class="btn__face btn__back">HÁBITATS</span>
+            </a>
+          </div>
+
+          <div class="menu-item step-3">
+            <img src="img/Ardilla.gif" alt="Ardilla" class="menu-icon lg top-right">
+            <a href="Pages/personal.html" class="btn btn--dark">
+              <span class="btn__face btn__front">PERSONAL</span>
+              <span class="btn__face btn__back">SEMBRADORES</span>
+            </a>
+          </div>
+
+          <div class="menu-item step-4">
+            <img src="img/Camaleon1.gif" alt="Camaleón" class="menu-icon lg top-left">
+            <a href="Pages/prom2025.html" class="btn btn--lime">
+              <span class="btn__face btn__front">PROM 2025</span>
+              <span class="btn__face btn__back">SEMILLAS 2025</span>
+            </a>
+          </div>
+
+          <div class="menu-item step-5">
+            <img src="img/Mono.gif" alt="Ardilla" class="menu-icon lg top-right">
+            <a href="Pages/galeria.html" class="btn btn--yellow">
+              <span class="btn__face btn__front">GALERÍA</span>
+              <span class="btn__face btn__back">EXPLORA</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <!-- LAGO -->
+    <div class="shore">
+      <img src="img/Lago.gif" alt="Lago" class="lago">
+    </div>
+  </section>
+
+
+  <!-- Sección 2: Libro que revela el contenido -->
+<section class="reveal" id="anuario-reveal" aria-labelledby="reveal-title">
+  <!-- Capa de “pintado” -->
+  <div class="reveal__paint" aria-hidden="true"></div>
+
+  <!-- Efectos -->
+  <div class="fx fx-leaves" aria-hidden="true"></div>
+  <div class="fx fx-stars"  aria-hidden="true"></div>
+
+  <!-- Escena del libro -->
+  <section class="libro-sec" id="sec-libro">
+    <div class="bg-paint" aria-hidden="true"></div>
+  <div class="book-stage">
+    <button class="book" id="bookTrigger" aria-expanded="false" aria-controls="reveal-content">
+      <img src="img/libro1.svg" alt="Abrir libro del anuario" class="book__cover">
+      <span class="book__page" aria-hidden="true"></span>
+      <span class="book__shadow" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <!-- Contenido que aparece tras abrir -->
+  <div class="reveal__content" id="reveal-content">
+    <div class="reveal__grid">
+      <div class="col col--image">
+        <img src="img/PajaroTronco.gif" alt="Ilustración ave sobre tronco" class="feature-illust">
+      </div>
+      <div class="col col--text">
+        <h2 id="reveal-title">Anuario 2024 - 2025</h2>
+        <p>
+          <b>¡Bienvenidx al Anuario Digital Reyes Biodiverso 2024-2025!</b>
+          Prepárate para un viaje lleno de recuerdos, risas y momentos inolvidables del Centro Cultural y Educativo Español Reyes Católicos. <br><br>
+          
+          Descubre fotos, aventuras del Reyes biodiverso, Prom2025 y mucho más, todo al alcance de un clic, sin salir de tu pantalla. Sumérgete en cada historia, revive cada instante y celebra lo que hizo de este año algo realmente especial.
+          <b>¡No esperes más y explora todo lo que traemos para tí!</b>
+        </p>
+        <a class="btn btn--download"
+           href="https://drive.google.com/file/d/1wG0t5Fhy5UJ9mUw20Zzigi7tD2Svahe8/view?usp=sharing"
+           download
+           target="_blank"
+           rel="noopener">
+          DESCARGAR
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="scroll-hint" aria-hidden="true">
+  <span class="scroll-hint__icon"></span>
+</div>
+
+<audio id="bookSfx" src="./sounds/page-flip.mp3" preload="auto"></audio>
+
+  <!-- Animaciones -->
+  <script src="js/scripts.js"></script>
+
+</body>
+</html>

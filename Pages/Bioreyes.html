@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BIOREYES</title>
+  <!-- 1) Primero la global, luego la específica -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/bioreyes.css" />
+</head>
+<body>
+  <!-- 2) Envoltorio que asegura 100vh y fondo correcto -->
+  <div class="bio-page">
+    <header class="bio-header">
+      <div class="bio-header__inner">
+        <div class="ribbon"><h1>#REYESBIODIVERSO</h1></div>
+      </div>
+      <svg class="header-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C240,128 480,0 720,64 960,128 1200,32 1440,64 L1440,160 L0,160 Z"/>
+      </svg>
+    </header>
+
+    <main class="bio-main" role="main">
+      <section class="cards" aria-label="Palabras">
+        <!-- 1. Embajador -->
+        <article class="card"
+          style="--bg:#7CC5AD; --tex:#5fb09e; --photo:url('../img/bioreyes/embajador.jpg');"
+          data-modal="embajador">
+          <div class="card__body">
+            <h3 class="card__title">
+              <span>PALABRAS DEL</span>
+              SEÑOR EMBAJADOR
+            </h3>
+            <button class="btn btn--cta" type="button">Ver más…</button>
+          </div>
+          <div class="card__photo" aria-hidden="true"></div>
+        </article>
+
+        <!-- 2. Agregada -->
+        <article class="card"
+          style="--bg:#8EAE48; --tex:#6f9031; --photo:url('../img/bioreyes/agregada.jpg');"
+          data-modal="agregada">
+          <div class="card__body">
+            <h3 class="card__title">
+              <span>PALABRAS DE LA</span>
+              SEÑORA AGREGADA
+            </h3>
+            <button class="btn btn--cta" type="button">Ver más…</button>
+          </div>
+          <div class="card__photo" aria-hidden="true"></div>
+        </article>
+
+        <!-- 3. Rector -->
+        <article class="card"
+          style="--bg:#C2C057; --tex:#9e9b39; --photo:url('../img/bioreyes/rector.jpg');"
+          data-modal="rector">
+          <div class="card__body">
+            <h3 class="card__title">
+              <span>PALABRAS DEL</span>
+              SEÑOR RECTOR
+            </h3>
+            <button class="btn btn--cta" type="button">Ver más…</button>
+          </div>
+          <div class="card__photo" aria-hidden="true"></div>
+        </article>
+
+        <!-- 4. Personeros -->
+        <article class="card"
+          style="--bg:#EEBB6F; --tex:#d29d4b; --photo:url('../img/bioreyes/personeros.jpg');"
+          data-modal="personeros">
+          <div class="card__body">
+            <h3 class="card__title">
+              <span>PALABRAS DE LOS</span>
+              PERSONEROS
+            </h3>
+            <button class="btn btn--cta" type="button">Ver más…</button>
+          </div>
+          <div class="card__photo" aria-hidden="true"></div>
+        </article>
+      </section>
+    </main>
+  </div><!-- /.bio-page -->
+
+<!-- =========================
+     MODAL: EMBAJADOR
+========================= -->
+<section class="modal" id="modal-embajador" aria-hidden="true">
+  <div class="modal__dialog" style="--modal-color:#7CC5AD; --panel-color:#ABD7C6">
+    <button class="modal__close" aria-label="Cerrar">×</button>
+
+    <!-- Panel interior (foto + texto) -->
+    <div class="modal__panel" data-theme="embajador">
+      <figure class="modal__figure">
+        <img src="../img/bioreyes/ModalEmbajador.png" alt="Señor Embajador">
+      </figure>
+
+      <div class="modal__content">
+        <div class="modal__text">
+          <p>Es un placer dirigirme por primera vez a la comunidad educativa del Centro Cultural y Educativo
+            Español Reyes Católicos como Embajador de España en Colombia, en este año tan significativo
+            para la proyección educativa y cultural de nuestro país.</p> <br>
+
+          <p>El curso 2024-2025 ha estado marcado por hitos que refuerzan el papel del Reyes como referente
+            entre los centros de titularidad del Estado español en el exterior. Uno de los momentos
+            más destacados fue la organización del Congreso de Centros de Convenio, que reunió en Bogotá
+            a representantes de instituciones educativas españolas en América Latina, generando un
+            espacio de reflexión, aprendizaje mutuo y fortalecimiento del trabajo en red. Que este evento
+            se haya celebrado en el Reyes Católicos es reflejo del liderazgo, la solidez institucional y el
+            compromiso que caracterizan a este centro.</p><br
+
+          <p>Otro acontecimiento fundamental del curso fue la presencia activa del colegio en la Feria Internacional
+            del Libro de Bogotá (FILBO), que este año tuvo a España como país invitado de
+            honor. La participación del Reyes en esta cita cultural supuso una magnífica oportunidad para
+            visibilizar el talento de sus estudiantes y docentes, y para proyectar el valor de la lengua, la
+            literatura y la cultura españolas en un espacio de diálogo iberoamericano.</p><br>
+
+          <p>Este Anuario recoge, a través de palabras e imágenes, el dinamismo y la riqueza de la vida escolar
+            a lo largo del curso. Desde los proyectos educativos desarrollados en las aulas hasta los
+            actos institucionales y las múltiples iniciativas culturales, todo ello refleja la implicación activa
+            de una comunidad educativa que trabaja con entusiasmo por una educación integral, inclusiva
+            y de calidad.</p><br>
+
+          <p>Aprovecho estas líneas para felicitar a todo el equipo del centro por su labor incansable, y muy
+            especialmente a quienes finalizan este ciclo escolar. A los egresados del curso 2024-2025 les
+            deseo un camino lleno de aprendizajes, oportunidades y compromiso con un mundo mejor.
+            Llevan consigo una formación sólida y unos valores que, sin duda, marcarán la diferencia.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rail EXTERNO al panel, pero DENTRO del diálogo -->
+    <div class="modal__rail" aria-hidden="true">
+      <button class="modal__btn modal__btn--up" type="button"></button>
+      <div class="modal__track"><div class="modal__thumb"></div></div>
+      <button class="modal__btn modal__btn--down" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     MODAL: AGREGADA
+========================= -->
+<section class="modal" id="modal-agregada" aria-hidden="true">
+  <div class="modal__dialog" style="--modal-color:#8EAE48; --panel-color:#D1DB9D">
+    <button class="modal__close" aria-label="Cerrar">×</button>
+
+    <div class="modal__panel" data-theme="agregada">
+      <figure class="modal__figure">
+        <img src="../img/bioreyes/ModalAgregada.png" alt="Agregada">
+      </figure>
+
+      <div class="modal__content">
+        <div class="modal__text">
+          <p>Estimada comunidad del Centro Cultural y Educativo Español Reyes Católicos de Bogotá: <br><br>
+            El Anuario que aquí presentamos recoge un resumen de la actividad que se ha desarrollado
+            en nuestro centro en todas las etapas educativas impartidas en él. El curso 2024-2025 ha sido
+            especialmente prolífico tanto en las actividades del centro educativo como en las del cultural
+            y he tenido la fortuna de ser testigo directo de buena parte de ellas.</p><br>
+          <p>Las imágenes de este Anuario muestran momentos de procesos que congelamos en el tiempo,
+            como fotogramas de una película o de un álbum fotográfico familiar. A ellas nos podemos
+            acercar con diferentes miradas (localizar a una persona, centrarnos en el contexto) y la que yo
+            he seleccionado para este almanaque consiste en reflexionar sobre los pasos previos y posteriores
+            en el desarrollo de cada una; a ellos quiero dedicar estos párrafos.</p><br>
+            <p>Para cualquier miembro de una comunidad educativa es fácil imaginarse los preliminares necesarios
+              para ejecutar las tareas: cómo y en qué momento se encaja la actividad en la programación
+              de aula y cómo se organiza a los estudiantes, de qué manera se preparan y localizan los
+              recursos humanos y materiales, en qué forma se ofrecerán instrucciones claras a los estudiantes,
+              tanto si la actividad se desarrolla en el centro o si se realiza fuera de él, cuándo se ofrecerá
+              la comunicación a las familias… Todos estos antecedentes, y algunos más, son necesarios para
+              cada uno de los proyectos que aquí inmortalizamos, aunque no se vean, por pequeños y sencillos
+              que nos parezcan.</p><br>
+            <p>Realizada la actividad, corresponderá reordenar los espacios, recoger los materiales y los elementos
+              olvidados (¡ay, las prisas!), reflejar los resultados de la actividad de aprendizaje en
+              la memoria de fin de curso para constatar los avances, informar a las familias y, sobre todo,
+              reflexionar con los estudiantes sobre lo que han aprendido y descubierto durante todo el proceso
+              para, si es necesario, elaborar un plan de mejora.</p><br>
+            <p>Sirvan estas líneas, también, para mostrar mi agradecimiento a las familias, siempre atentas
+              a los vaivenes emocionales y académicos de nuestros estudiantes; a ellos mismos, por su
+              constancia en el estudio para llegar a buen puerto y contribuir a que el Reyes Católicos sea
+              un centro español de referencia en el extranjero, a nuestros docentes, por su alto desempeño
+              profesional y su implicación en todas las actividades del centro y al personal de administración
+              y servicios por estar pendientes de todo aquello en lo que se les pueda necesitar.</p><br>
+            <p>El Anuario que hoy presentamos es un claro testimonio de la actividad académica y cultural y
+              de la riqueza humana de nuestro centro.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal__rail" aria-hidden="true">
+      <button class="modal__btn modal__btn--up" type="button"></button>
+      <div class="modal__track"><div class="modal__thumb"></div></div>
+      <button class="modal__btn modal__btn--down" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     MODAL: RECTOR
+========================= -->
+<section class="modal" id="modal-rector" aria-hidden="true">
+  <div class="modal__dialog" style="--modal-color:#C2C057; --panel-color:#F3EB79">
+    <button class="modal__close" aria-label="Cerrar">×</button>
+
+    <div class="modal__panel" data-theme="rector">
+      <figure class="modal__figure">
+        <img src="../img/bioreyes/ModalRector.png" alt="Rector">
+      </figure>
+
+      <div class="modal__content">
+        <div class="modal__text">
+          <p>Querida comunidad del Colegio Español Reyes Católicos:</p><br>
+          <p>Al llegar al final de este curso escolar, quiero detenerme un momento para expresar mi más
+            sincero agradecimiento a todos quienes han hecho parte de este año tan especial. Cada día
+            vivido en el colegio ha sido una oportunidad para crecer, aprender, compartir y, sobre todo,
+            construir juntos una comunidad educativa sólida, cercana y comprometida.</p><br>
+          <p>A nuestros estudiantes, gracias por ser el alma del colegio. Vuestro entusiasmo, creatividad,
+            vuestras preguntas y alegría son la energía que nos mueve. Nos inspiran a seguir trabajando
+            con pasión. A los que terminan etapa y se despiden de estas aulas, les deseamos un futuro
+            lleno de oportunidades y sueños cumplidos. Llevaos con vosotros lo aprendido, pero también
+            lo vivido, lo compartido y lo sentido.</p><br>
+          <p>A las familias, gracias por su confianza, por el apoyo constante, por acompañarnos en este
+            proceso educativo que sabemos no es tarea fácil. Educar es una labor compartida y contar con
+            ustedes hace la diferencia.</p><br>
+          <p>Quiero agradecer también al profesorado y a todo el personal del centro: su entrega, profesionalismo,
+            creatividad y dedicación son el pilar sobre el que se sostiene nuestro proyecto. Cada
+            gesto, cada clase, cada conversación con un estudiante tiene un impacto que va mucho más
+            allá de lo académico.</p><br>
+          <p>Un agradecimiento muy especial a mi equipo directivo. Gracias por su compromiso incondicional,
+            por su visión, por su capacidad de estar siempre un paso adelante, por la serenidad en
+            los momentos complejos y por la cercanía en los cotidianos. Ha sido un privilegio recorrer este
+            año a vuestro lado.</p><br>
+          <p>A todas las personas que hacen parte del día a día del colegio —desde el aula hasta la administración,
+            desde los servicios generales hasta el acompañamiento más personal—, mi reconocimiento
+            por su trabajo silencioso pero imprescindible.</p><br>
+          <p>Este anuario recoge en imágenes y palabras la historia de un curso lleno de momentos que,
+            aunque ya forman parte del pasado, quedarán en la memoria de todos. Que sirva para celebrar
+            lo vivido, para reconocer el esfuerzo colectivo y para seguir soñando juntos.
+            Gracias por formar parte de esta comunidad que educa con alma y con sentido. Que el descanso
+            que viene sea renovador, y que el próximo curso nos encuentre, como siempre, con ilusión,
+            compromiso y muchas ganas de seguir construyendo.
+            Con afecto y gratitud, <b>Francisco Martínez Navarro</b></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal__rail" aria-hidden="true">
+      <button class="modal__btn modal__btn--up" type="button"></button>
+      <div class="modal__track"><div class="modal__thumb"></div></div>
+      <button class="modal__btn modal__btn--down" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<!-- =========================
+     MODAL: PERSONEROS
+========================= -->
+<section class="modal" id="modal-personeros" aria-hidden="true">
+  <div class="modal__dialog" style="--modal-color:#EEBB6F; --panel-color:#F9E0BC">
+    <button class="modal__close" aria-label="Cerrar">×</button>
+
+    <div class="modal__panel" data-theme="personeros">
+      <figure class="modal__figure">
+        <img src="../img/bioreyes/ModalPersoneros.png" alt="Personeros">
+      </figure>
+
+      <div class="modal__content">
+        <div class="modal__text">
+          <p><b>Sergio Fernando Botina Ávila</b></p><br>
+          <p>Este año el hecho de ser personero ha resultado una de las experiencias que más me han conectado
+            con el Reyes. Asumí este cargo con el compromiso de representar sus voces, defender sus ideas y contribuir
+            a que nuestro colegio fuera un lugar mejor. No fue un camino fácil: hubo desafíos, desacuerdos
+            y momentos en los que las cosas no salieron como esperábamos. Pero también hubo diálogo, empatía,
+            aprendizaje, risas y, sobre todo, un profundo sentido de comunidad.</p><br>
+          <p>Gracias a cada uno de los que confiaron en nosotros, por acercarse con inquietudes, propuestas y críticas,
+            y a aquellos por recordarme que esto nunca fue un privilegio, sino una responsabilidad que se honra
+            con escucha y acción. Gracias también a aquellos que aportaron su granito de arena y a los que vieron
+            en nosotros un medio para canalizar sus ideas y volverlas realidad. Ustedes fueron la prueba de que
+            efectivamente unidos podíamos más. Tanto Duncan como yo estamos seguros de que ese sentimiento
+            de unión perdurará en el tiempo.</p><br>
+          <p>Ahora se acaba este capítulo del libro de mi vida con el corazón lleno de gratitud. Me despido no solo
+            como su personero, sino como un compañero más: uno que también caminó por los pasillos del Reyes,
+            que rio en el Reyes, que aprendió en el Reyes, que conoció a algunas de las mejores personas en el Reyes
+            y que, con el tiempo, vio en el Reyes un segundo hogar. Nos vemos en el futuro, donde sea que estemos,
+            siguiendo firmes, defendiendo nuestras ideas y sueños.</p><br>
+
+          <br><p><b>Duncan Valiente Reyes</b></p><br>
+          <p>Viendo las fotos que tomamos de todos ustedes y recordando lo bonito y divertido que fueron esos días
+            de campaña, entendí que Unión Reyes no somos solo Sergio y yo. Unión Reyes son todos ustedes: los
+            que se pintaron de naranja, los que se tomaron fotos y confiaron en que juntos lograríamos un verdadero
+            cambio.</p><br>
+          <p>No existen palabras suficientes para agradecerles todo el cariño y apoyo, ni para expresar cuánto los voy
+            a extrañar. Este año quedará grabado en mi memoria para siempre.</p><br>
+          <p>Estoy convencido de que Unión Reyes no será simplemente una personería más. El cambio que logramos
+            juntos y la comunidad que construimos dejarán una huella que durará mucho tiempo. Por supuesto,
+            nada de esto lo hicimos solos. Sergio y yo estuvimos acompañados por personas clave como Simón
+            Ríos, Patricia Gómez y Juan Ignacio Castro, entre otros, que fueron parte fundamental del camino. Pero,
+            sobre todo, quiero agradecer a alguien muy especial, Jaione Pozuelo, que con el tiempo dejó de ser solo
+            nuestra profesora para convertirse en una gran amiga. Su apoyo constante y su confianza son algo que
+            siempre recordaré con cariño y por lo que estaré eternamente agradecido.</p><br>
+          <p>Encontré en el Reyes mi segunda casa, mi segunda familia. Quién iba a pensar que aquel primer día en el
+            colegio marcaría el inicio de una etapa llena de recuerdos y experiencias difíciles de olvidar, conociendo
+            profesores y personal que se volvieron amigos, y amigos que se volvieron familia. Hoy cierro esta etapa con
+            orgullo y gratitud, sabiendo que fuimos, y siempre seremos, la mejor personería que ha tenido el Reyes.</p><br>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal__rail" aria-hidden="true">
+      <button class="modal__btn modal__btn--up" type="button"></button>
+      <div class="modal__track"><div class="modal__thumb"></div></div>
+      <button class="modal__btn modal__btn--down" type="button"></button>
+    </div>
+  </div>
+</section>
+
+<a href="../Index.html" class="btn-home">HOME</a>
+<script src="../js/bioreyes.modals.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Memorias – Bioreyes</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/memorias.css">
+  </head>
+  <body>
+    <section class="memorias" aria-labelledby="mem-title">
+      <div class="mem-leaves" aria-hidden="true"></div>
+
+      <div class="mem__container">
+        <h2 id="mem-title" class="mem__title">MEMORIAS</h2>
+
+        <!-- Carrusel -->
+        <div class="mem-carousel" id="memCarousel" aria-roledescription="carrusel">
+          <button class="mem-nav mem-nav--prev" aria-label="Anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+
+          <div class="mem-track is-fullbleed" role="group" aria-label="Tarjetas de memorias">
+            <article class="mem-card" data-src="/img/memorias/ProCentro.svg">
+              <button class="mem-btnTop" type="button">Ver más...</button>
+              <div class="mem-art"></div>
+            </article>
+            <article class="mem-card" data-src="/img/memorias/comDigitalizacion.svg">
+              <button class="mem-btnTop" type="button">Ver más...</button>
+              <div class="mem-art"></div>
+            </article>
+            <article class="mem-card" data-src="/img/memorias/experiencias.svg">
+              <button class="mem-btnTop" type="button">Ver más...</button>
+              <div class="mem-art"></div>
+            </article>
+            <article class="mem-card" data-src="/img/memorias/APAuncoli.svg">
+              <button class="mem-btnTop" type="button">Ver más...</button>
+              <div class="mem-art"></div>
+            </article>
+            <article class="mem-card" data-src="/img/memorias/comResponsabilidad.svg">
+              <button class="mem-btnTop" type="button">Ver más...</button>
+              <div class="mem-art"></div>
+            </article>
+          </div>
+
+          <button class="mem-nav mem-nav--next" aria-label="Siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Banner Centro Cultural -->
+        <div class="cc-band is-fullbleed">
+          <div class="cc__inner">
+            <!-- Desktop: íconos separados -->
+            <div class="cc__icon cc__icon--left">
+              <img src="/img/memorias/mascaras.gif" alt="" aria-hidden="true">
+            </div>
+
+            <h3 class="cc__title">CENTRO CULTURAL</h3>
+
+            <div class="cc__icon cc__icon--right">
+              <img src="/img/memorias/Manos.gif" alt="" aria-hidden="true">
+            </div>
+
+            <div class="cc__actions">
+              <a class="cc__btn cc__btn--home" href="/index.html">Home</a>
+              <a class="cc__btn cc__btn--more" href="#">Ver más...</a>
+            </div>
+
+            <!-- Móvil: íconos juntos arriba -->
+            <div class="cc__iconsMobile" aria-hidden="true">
+              <img src="/img/memorias/mascaras.gif" alt="">
+              <img src="/img/memorias/Manos.gif" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="/js/memorias.js" defer></script>
+  </body>
+</html>
